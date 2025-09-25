@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mobile Lock/Unlock Example</title>
+  <script>
+    function mobile(sw) {
+      var pic;
+      if(sw == 0) {
+        // Mobile Locked
+        pic = "https://cdn-icons-png.flaticon.com/512/3064/3064197.png";
+      } else {
+        // Mobile Unlocked
+        pic = "https://cdn-icons-png.flaticon.com/512/3064/3064198.png";
+      }
+      document.getElementById('myMobile').src = pic;
+    }
+  </script>
+</head>
+<body>
+
+<h2>Mobile Lock/Unlock Example</h2>
+
+<img id="myMobile" 
+     src="https://cdn-icons-png.flaticon.com/512/3064/3064197.png" 
+     width="150" height="250" alt="Mobile">
+
+<p>
+  <button onclick="mobile(1)">Unlock Mobile</button>
+  <button onclick="mobile(0)">Lock Mobile</button>
+</p>
+
+</body>
+</html>
